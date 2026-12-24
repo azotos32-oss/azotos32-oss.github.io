@@ -1,0 +1,1 @@
+Extract the whole folder. Open preview.html for editing or index.html for your public site. Keep media next to both. Choose new media from the media folder so exports stay small. Save editable downloads as preview.html and public downloads as index.html in this folder.
